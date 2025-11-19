@@ -31,5 +31,5 @@ Run the tool providing the input directory and output directory:
 
 Example:
 ```bash
-./cropper23 ./photos ./processed
+./cropper23 ./input ./output
 ```

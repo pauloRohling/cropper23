@@ -10,7 +10,7 @@ import (
 
 func main() {
 	if len(os.Args) < 3 {
-		log.Fatal("Usage: cropper <input_dir> <output_dir>")
+		log.Fatal("Usage: cropper23 <input_dir> <output_dir>")
 	}
 
 	inputDir := os.Args[1]
